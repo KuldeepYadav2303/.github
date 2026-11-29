@@ -1,0 +1,13 @@
+{
+    "name": "Kuldeep Organization Workflow",
+    "description": "Kuldeep Organization CI workflow template.",
+    "iconName": "example-icon",
+    "categories": [
+        "Go"
+    ],
+    "filePatterns": [
+        "package.json$",
+        "^Dockerfile",
+        ".*\\.md$"
+    ]
+}
